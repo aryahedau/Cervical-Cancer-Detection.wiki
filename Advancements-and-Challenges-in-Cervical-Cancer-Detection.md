@@ -30,28 +30,26 @@ To critically evaluate existing detection methodologies (traditional, digital im
 
 # Approaches Summary
 
-|---------------------------|----------------------------------------------------------------------------|----------------------------------------|
 |       **Category**        |                           **Key Techniques**                               |         **Representative Works**       |
 |---------------------------|----------------------------------------------------------------------------|----------------------------------------|
 | **Traditional Screening** | Pap Smear, HPV DNA Testing, VIA                                            | Doe et al. (2018), Zhang et al. (2020) |
 | **Image Processing**      | Segmentation (Thresholding, Active Contours, Mask R-CNN),                  | Lee et al. (2019), Kumar et al. (2021) |
 | **Machine Learning**      | SVM, Random Forest, K-NN, Ensemble Methods                                 | Smith & Patel (2020), Fernandez (2022) |
 | **Deep Learning**         | CNN Architectures, Vision Transformers, Hybrid Models                      | Rao et al. (2023), Nguyen et al. (2024)|
-|---------------------------|----------------------------------------------------------------------------|----------------------------------------|
+
 > *Each category is critically assessed for detection accuracy, computational complexity, and suitability for low-resource settings.*
 
 ---
 
 # Team Contributions
 
-|------------|-----------------------------|------------------------------------------------------------------------------|
 | **Member** | **Role & Expertise**        | **Specific Contributions**                                                   |
 |------------|-----------------------------|------------------------------------------------------------------------------|
 | **Harsh**  | Traditional Screening       | Drafted the Problem Statement and Background; reviewed epidemiology studies. |
 | **Rama**   | Image Processing Specialist | Compiled and synthesized digital image processing techniques.                |
 | **Arya**   | ML & Data Analytics Lead    | Summarized machine learning models; built comparative performance tables.    |
 | **Sanket** | Deep Learning Researcher    | Authored deep learning framework analysis; outlined future research agenda.  |
-|------------|-----------------------------|------------------------------------------------------------------------------|
+
 ---
 
 # References
